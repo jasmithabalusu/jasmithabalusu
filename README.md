@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Jasmitha Balusu 👋
 
-<!--
-**jasmithabalusu/jasmithabalusu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (3rd Year)
 
-Here are some ideas to get you started:
+💻 Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Django, SQL, Data Structures & Algorithms
+
+🚀 Working on:
+- Student Management System
+- To-Do Application
+- Python Mini Projects
+
+🛠️ Skills
+- Python
+- SQL
+- HTML/CSS
+- Git & GitHub
+- Basic Django
+
+📚 Interests
+- Backend Development
+- Problem Solving
+- Open Source
+
+📫 Contact
+Email: jasmithabalusu182@gmail.com
